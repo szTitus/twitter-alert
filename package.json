@@ -1,10 +1,11 @@
 {
   "name": "twitter-alert-bot",
-  "version": "1.0.0",
-  "description": "Surveille Twitter via Nitter RSS et alerte via Telegram",
+  "version": "2.0.0",
+  "description": "Surveille un compte Twitter et envoie des résumés quotidiens via Telegram",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "node --test"
   },
   "dependencies": {}
 }
