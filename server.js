@@ -8,7 +8,7 @@ const CONFIG = {
   POLL_INTERVAL_MS: parseInt(process.env.POLL_INTERVAL_MS) || 15 * 60 * 1000,
 
   // Heures des résumés (heure de TIMEZONE)
-  DIGEST_TIMES: parseTimes(process.env.DIGEST_TIMES || '08:00,13:00,20:00'),
+  DIGEST_TIMES: parseTimes(process.env.DIGEST_TIMES || '02:00,08:00,13:00,20:00'),
   TIMEZONE:     process.env.TIMEZONE || 'Europe/Paris',
 
   // false = résumer tous les tweets, pas seulement ceux avec ‼️ / ❗️
